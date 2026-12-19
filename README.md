@@ -1,1 +1,1 @@
-Author name: Muhammad Azaan Memon
+Author-name: Muhammad Azaan Memon
